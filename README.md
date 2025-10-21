@@ -1,4 +1,4 @@
-nimal Image Classification with CNNs
+Animal Image Classification with CNNs
 
 This project implements an image classification pipeline using Convolutional Neural Networks (CNNs) in TensorFlow and Keras to recognize animal species (bear, horse, zebra) from photographs. The dataset is a curated subset of the COCO 2014 validation set, organized into three classes for efficient experimentation and learning.
 Features
